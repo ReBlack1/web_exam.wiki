@@ -1,5 +1,4 @@
-   scheme: 
-{
+
         img: String,
         characterName: String,
         class: String,
@@ -208,4 +207,3 @@
         },
 
         misc: String
-    }
