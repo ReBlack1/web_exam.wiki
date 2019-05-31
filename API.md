@@ -8,8 +8,11 @@
 
 ### ВОЗМОЖНЫЕ ОТВЕТЫ:
 **{ status: false, message: "name is taken" }** - такой nickname уже существует в БД 
+
 **{ status: false, message: "login is taken" }** - такой login уже существует в БД 
+
 **{ status: false, message: "email is taken" }** - такой email уже существует в БД 
+
 **{ status: true, message: "acc was created" }** - аккаунт успешно создан
 
 ### КОММЕНТАРИИ:
